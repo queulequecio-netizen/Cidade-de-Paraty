@@ -1,0 +1,220 @@
+Body{
+    font-family: "Proppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    height: 150px;
+    background-color: #fff;
+}
+
+.topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.topo img{
+    margin-left: 150px;
+}
+nav{
+    margin: 0 80px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #333;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+ .secao-capa div {
+    width: 100%;
+    height: 400px;
+    text-align:center;
+    position:relative;
+    top:0;
+    left:0;
+    background-image:url("imagens/bg-estacao.jpg");
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.secao-capa{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-image: url("imagens/bg-estacao.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.secao-capa::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0,);
+    opacity:0.5;
+    z-index: -1;
+}
+
+section{
+    padding: 30px 0;
+}
+
+.secao-capa h1{
+    font-size: 90px;
+    color: #ffffffcf;
+    text-shadow: 1px 2px 5px #000000;
+}
+.secao-capa h1, .secao-capa h2{
+    margin: 0;
+    padding: 0;
+}
+
+.secao-capa h2{
+    font-size: 30px;
+    color: #ffffffcf;
+    text-shadow: 1px 2px 0px #000000;
+}
+
+.sobre-cidade{
+    width: 100%;
+    height: 1400px;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+}
+
+.sobre-cidade h2{
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.sobre-cidade p{
+    width:60%;
+    text-align: justify;
+    color:#292626;
+    font-size: 16px;
+    line-height: 34px;
+}
+
+.sobre-cidade p::first-letter{
+    font-size: 30px;
+    font-weight: bold;
+    color: #407;
+    float: left;
+    margin-right: 5px;
+}
+
+.secao-pontos{
+    width: 100%;
+    height:1000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-color{
+    background-color: #f0f0f0;
+}
+
+.secao-pontos h2{
+    font-size: 30px;
+    color: #333;
+    margin-top: 5px;
+}
+
+.secao-lista{
+    text-align: justify;
+    margin: 0 auto;
+    width: 50%;
+}
+
+.secao-lista p::first-letter{
+    font-size:22px;
+    font-weight: bold;
+    color: rgb(34, 30, 36);
+}
+
+ li::before{
+    content:"";
+    width:20px;
+    height: 20px;
+    background-image:url("imagens/seta.png");
+    margin-right:8px;
+    display: inline-block;
+}
+
+.lista li{
+    list-style-type: none;
+    padding: 5px;
+    color: #191717;
+    font-size: 16px;
+}
+
+.galeria img{
+    width: 400px;
+    height:350px;
+    opacity:0.6;
+}
+
+.galeria h2{
+    text-align: center;
+    color: #000;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.galeria p{
+    text-align: center;
+    color: #000;
+    font-size: 20px;
+    
+}
+
+.secao-galeria{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.galeria{
+    width: 100%;
+    height:auto;
+    padding:0;
+}
+
+.galeria img:hover{
+    border: 4px solid #407;
+    opacity:1;
+}
+
+footer{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(235, 243, 88);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
