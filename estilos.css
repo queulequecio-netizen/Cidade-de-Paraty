@@ -53,9 +53,7 @@ nav a{
     position: relative;
     width: 100%;
     height: 100%;
-    background-image: url("imagens/bg-estacao.jpg");
-    background-size: cover;
-    background-repeat: no-repeat;
+    padding: 0;
 }
 
 .secao-capa::before{
@@ -65,9 +63,8 @@ nav a{
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0,);
+    background-color: rgba(0, 0, 0);
     opacity:0.5;
-    z-index: -1;
 }
 
 section{
@@ -92,7 +89,7 @@ section{
 
 .sobre-cidade{
     width: 100%;
-    height: 1400px;
+    height: 100%;
     display: flex;
     flex-direction: column;
     justify-content:center;
@@ -193,24 +190,23 @@ section{
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 5px;
 }
 
 .galeria{
     width: 100%;
     height:auto;
-    padding:0;
 }
 
 .galeria img:hover{
     border: 4px solid #407;
     opacity:1;
+    margin:0;
 }
 
 footer{
     width: 100%;
     height: 50px;
-    background-color: rgb(235, 243, 88);
+    background-color: rgb(245, 255, 64);
     display: flex;
     justify-content: center;
     align-items: center;
